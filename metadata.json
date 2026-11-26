@@ -1,0 +1,6 @@
+{
+  "name": "ParkWise",
+  "description": "Smart multi-level parking management system for two-wheelers, cars, and heavy vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
